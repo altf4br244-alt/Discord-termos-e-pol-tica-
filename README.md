@@ -1,0 +1,1 @@
+# Discord-termos-e-pol-tica-
